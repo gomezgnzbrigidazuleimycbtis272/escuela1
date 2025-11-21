@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TINY HUB-GG</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .main-container {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+        
+        .header {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #444;
+            padding: 10px 0;
+        }
+        
+        .nav-item {
+            color: white;
+            cursor: pointer;
+            padding: 5px 10px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+        }
+        
+        .sidebar {
+            width: 250px;
+            background-color: white;
+            padding: 20px;
+            border-right: 1px solid #ddd;
+        }
+        
+        .main-content {
+            flex: 1;
+            padding: 0 20px;
+        }
+        
+        .user-info {
+            margin-bottom: 30px;
+        }
+        
+        .user-name {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .user-email {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .separator {
+            height: 1px;
+            background-color: #ddd;
+            margin: 20px 0;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .menu-list {
+            list-style: none;
+        }
+        
+        .menu-item {
+            padding: 10px 0;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .menu-item:hover {
+            background-color: #f9f9f9;
+        }
+        
+        .categories-list {
+            list-style: none;
+        }
+        
+        .category-item {
+            padding: 12px 0;
+            font-size: 16px;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .category-item:hover {
+            background-color: #f9f9f9;
+        }
+        
+        .page {
+            display: none;
+        }
+        
+        .active {
+            display: block;
+        }
+        
+        .item-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .item {
+            background-color: white;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .item-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .item-description {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .btn-primary {
+            background-color: #333;
+            color: white;
+        }
+        
+        .btn-secondary {
+            background-color: #f0f0f0;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header" id="pageHeader">HOME</div>
+        <div class="nav">
+            <div class="nav-item" onclick="navigate('index.html')">HOME</div>
+            <div class="nav-item" onclick="navigate('create.html')">New</div>
+            <div class="nav-item" onclick="showSection('collection')">collection</div>
+            <div class="nav-item" onclick="showSection('popular')">Popular</div>
+            <div class="nav-item" onclick="showSection('collection2')">Collection</div>
+            <div class="nav-item" onclick="showSection('sale')">SALE</div>
+        </div>
+        <div class="content">
+            <div class="sidebar">
+                <div class="user-info">
+                    <div class="user-name"># Amy González</div>
+                    <div class="user-email">Amygnzz@gmail.com</div>
+                </div>
+                <div class="separator"></div>
+                <div class="section-title">HOME</div>
+                <ul class="menu-list">
+                    <li class="menu-item" onclick="showSection('categories')">CATEGORIAS</li>
+                    <li class="menu-item" onclick="showSection('profile')">MY PERFIL</li>
+                    <li class="menu-item" onclick="showSection('favorites')">FAVORITO</li>
+                    <li class="menu-item" onclick="showSection('settings')">AJUSTES</li>
+                </ul>
+            </div>
+            <div class="main-content" id="mainContent">
+                <!-- El contenido específico de cada página se cargará aquí -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function navigate(page) {
+            window.location.href = page;
+        }
+        
+        function showSection(section) {
+            // Esta función se implementará en cada página específica
+            console.log('Mostrar sección:', section);
+        }
+    </script>
+</body>
+</html>

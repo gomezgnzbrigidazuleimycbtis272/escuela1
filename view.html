@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TINY HUB-GG - Detalles del Producto</title>
+    <style>
+        .product-detail {
+            display: flex;
+            gap: 30px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .product-image {
+            flex: 1;
+            max-width: 400px;
+            height: 400px;
+            background-color: #f0f0f0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 18px;
+        }
+        
+        .product-info {
+            flex: 1;
+        }
+        
+        .product-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .product-price {
+            font-size: 24px;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .product-description {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .product-options {
+            margin-bottom: 20px;
+        }
+        
+        .option-group {
+            margin-bottom: 15px;
+        }
+        
+        .option-label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .option-select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .btn-container {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .btn {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        .btn-primary {
+            background-color: #333;
+            color: white;
+            flex: 1;
+        }
+        
+        .btn-secondary {
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        
+        .product-specs {
+            margin-top: 30px;
+        }
+        
+        .specs-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .specs-list {
+            list-style: none;
+        }
+        
+        .spec-item {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .spec-label {
+            font-weight: bold;
+            display: inline-block;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header">DETALLES DEL PRODUCTO</div>
+        <div class="nav">
+            <div class="nav-item" onclick="navigate('index.html')">HOME</div>
+            <div class="nav-item" onclick="navigate('create.html')">New</div>
+            <div class="nav-item" onclick="showSection('collection')">collection</div>
+            <div class="nav-item" onclick="showSection('popular')">Popular</div>
+            <div class="nav-item" onclick="showSection('collection2')">Collection</div>
+            <div class="nav-item" onclick="showSection('sale')">SALE</div>
+        </div>
+        <div class="content">
+            <div class="sidebar">
+                <div class="user-info">
+                    <div class="user-name"># Amy González</div>
+                    <div class="user-email">Amygnzz@gmail.com</div>
+                </div>
+                <div class="separator"></div>
+                <div class="section-title">HOME</div>
+                <ul class="menu-list">
+                    <li class="menu-item" onclick="showSection('categories')">CATEGORIAS</li>
+                    <li class="menu-item" onclick="showSection('profile')">MY PERFIL</li>
+                    <li class="menu-item" onclick="showSection('favorites')">FAVORITO</li>
+                    <li class="menu-item" onclick="showSection('settings')">AJUSTES</li>
+                </ul>
+            </div>
+            <div class="main-content">
+                <div class="product-detail">
+                    <div class="product-image">
+                        Imagen del Producto
+                    </div>
+                    
+                    <div class="product-info">
+                        <h1 class="product-title">Camiseta Premium</h1>
+                        <div class="product-price">$29.99</div>
+                        
+                        <div class="product-description">
+                            Camiseta de alta calidad confeccionada con 100% algodón orgánico. Diseño moderno y cómodo, perfecta para uso diario. Disponible en una variedad de colores y tallas para adaptarse a tus preferencias.
+                        </div>
+                        
+                        <div class="product-options">
+                            <div class="option-group">
+                                <label class="option-label" for="colorSelect">Color</label>
+                                <select id="colorSelect" class="option-select">
+                                    <option value="">Seleccione un color</option>
+                                    <option value="negro">Negro</option>
+                                    <option value="blanco">Blanco</option>
+                                    <option value="azul">Azul</option>
+                                    <option value="rojo">Rojo</option>
+                                </select>
+                            </div>
+                            
+                            <div class="option-group">
+                                <label class="option-label" for="sizeSelect">Talla</label>
+                                <select id="sizeSelect" class="option-select">
+                                    <option value="">Seleccione una talla</option>
+                                    <option value="s">S - Pequeña</option>
+                                    <option value="m">M - Mediana</option>
+                                    <option value="l">L - Grande</option>
+                                    <option value="xl">XL - Extra Grande</option>
+                                </select>
+                            </div>
+                            
+                            <div class="option-group">
+                                <label class="option-label" for="quantitySelect">Cantidad</label>
+                                <select id="quantitySelect" class="option-select">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="btn-container">
+                            <button class="btn btn-primary" onclick="addToCart()">Añadir al Carrito</button>
+                            <button class="btn btn-secondary" onclick="navigate('index.html')">Seguir Comprando</button>
+                        </div>
+                        
+                        <div class="product-specs">
+                            <h3 class="specs-title">Especificaciones del Producto</h3>
+                            <ul class="specs-list">
+                                <li class="spec-item">
+                                    <span class="spec-label">Material:</span> 100% Algodón Orgánico
+                                </li>
+                                <li class="spec-item">
+                                    <span class="spec-label">Color:</span> Disponible en Negro, Blanco, Azul, Rojo
+                                </li>
+                                <li class="spec-item">
+                                    <span class="spec-label">Tallas:</span> S, M, L, XL
+                                </li>
+                                <li class="spec-item">
+                                    <span class="spec-label">Cuidado:</span> Lavable a máquina, no usar lejía
+                                </li>
+                                <li class="spec-item">
+                                    <span class="spec-label">Origen:</span> Hecho en Colombia
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function navigate(page) {
+            window.location.href = page;
+        }
+        
+        function showSection(section) {
+            alert(`Mostrando sección: ${section}`);
+        }
+        
+        function addToCart() {
+            const color = document.getElementById('colorSelect').value;
+            const size = document.getElementById('sizeSelect').value;
+            const quantity = document.getElementById('quantitySelect').value;
+            
+            if (!color || !size) {
+                alert('Por favor seleccione color y talla antes de añadir al carrito');
+                return;
+            }
+            
+            alert(`Producto añadido al carrito:\nColor: ${color}\nTalla: ${size}\nCantidad: ${quantity}`);
+            
+            // En una implementación real, aquí se añadiría el producto al carrito
+        }
+    </script>
+</body>
+</html>
